@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<link href="https://images.unsplash.com" rel="preconnect"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Explore the Alpine Ascents photo gallery and a mountain conservation video resource." name="description"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="../css/style.css" rel="stylesheet"/>
+<script defer="" src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script defer="" src="https://unpkg.com/lucide@latest"></script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script defer="" src="../js/script.js"></script>
+<title>Gallery | Alpine Ascents</title>
+</head>
+<body><a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                <img src="../assets/images/logo.png" alt="Alpine Ascent Logo">
+                <span>ALPINE ASCENT</span>
+            </a>
+            <div class="header-info">
+    <div class="visitor-counter">
+        Visitors: <span id="visitorCount">0</span>
+    </div>
+
+    <div class="date-time">
+        <span id="currentDateTime"></span>
+    </div>
+</div>
+<ul class="nav-links" id="navLinks">
+<li><a href="../../index.html"><i data-lucide="house"></i> Home</a></li>
+<li><a href="about.html"><i data-lucide="info"></i> About</a></li>
+<li><a href="history.html"><i data-lucide="landmark"></i> History</a></li>
+<li><a href="records.html"><i data-lucide="trophy"></i> Records</a></li>
+<li><a href="techniques.html"><i data-lucide="mountain"></i> Techniques</a></li>
+<li><a href="organizations.html"><i data-lucide="users"></i> Organizations</a></li>
+<li><a aria-current="page" class="active" href="gallery.html"><i data-lucide="images"></i> Gallery</a></li>
+<li><a href="latest.html">Latest Developments</a></li>
+<li><a href="guidelines.html">General Guidelines</a></li>
+</ul>
+<button aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" id="menuToggle">
+<i data-lucide="menu"></i>
+</button>
+</nav>
+</header>
+<main class="gallery-page" id="main-content">
+<section class="gallery-hero">
+<span class="gallery-eyebrow">MOUNTAINS IN PICTURES</span>
+<h1>Explore the World’s Great Mountains</h1>
+<p>Discover mountain landscapes from the Himalaya, Karakoram, Alps, Japan and Patagonia. Choose a photograph to read the story of that mountain.</p>
+</section>
+<section class="gallery-intro">
+<span class="gallery-kicker">THE MOUNTAIN COLLECTION</span>
+<h2>Every peak has a story</h2>
+<p>Browse more than twenty mountain photographs. Each image opens the matching mountain history on the History page. Images load from an optimized photo CDN as you scroll.</p>
+</section>
+<section aria-label="Mountain photograph collection" class="gallery-collection">
+<div aria-label="Filter mountain photographs" class="gallery-filters" role="group">
+<button aria-pressed="true" class="gallery-filter active" data-filter="all" type="button">All mountains</button>
+<button aria-pressed="false" class="gallery-filter" data-filter="himalaya" type="button">Himalaya</button>
+<button aria-pressed="false" class="gallery-filter" data-filter="karakoram" type="button">Karakoram</button>
+<button aria-pressed="false" class="gallery-filter" data-filter="alps" type="button">Alps</button>
+<button aria-pressed="false" class="gallery-filter" data-filter="other" type="button">Other ranges</button>
+</div>
+<div class="gallery-grid" id="galleryGrid">
+<article class="gallery-card" data-category="himalaya">
+<a aria-label="Read the history of Mount Everest" class="gallery-history-link" href="history.html#mount-everest">
+<img alt="Snow-covered Mount Everest rising above the Himalayan ridgelines at sunset." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1741257067896-18b4b688766f?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1741257067896-18b4b688766f?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1741257067896-18b4b688766f?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Mount Everest</strong>
+<small>Nepal / Tibet · Himalayan summit at sunset</small>
+<span class="gallery-card-description">The world’s highest peak, rising above the Khumbu and Tibetan plateau.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/snow-capped-mountain-peak-against-a-clear-blue-sky-dCMSxWkzkbk" rel="noopener noreferrer" target="_blank">Photo: Mauricio Manzato / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="himalaya">
+<a aria-label="Read the history of Everest, Makalu &amp; Lhotse" class="gallery-history-link" href="history.html#himalayan-peaks">
+<img alt="Himalayan mountain peaks glowing in the first light of sunrise." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1672380797966-8b2cbaeaea9d?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1672380797966-8b2cbaeaea9d?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1672380797966-8b2cbaeaea9d?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Everest, Makalu &amp; Lhotse</strong>
+<small>Himalaya · Sunrise over three great peaks</small>
+<span class="gallery-card-description">A distant Himalayan panorama where first light reaches neighbouring summits.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/a-view-of-a-snow-covered-mountain-at-sunset-gRV8ULJjFJI" rel="noopener noreferrer" target="_blank">Photo: Nikhil Bhat / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="karakoram">
+<a aria-label="Read the history of K2" class="gallery-history-link" href="history.html#k2">
+<img alt="A steep snow-covered mountain peak above a rugged glacial valley." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1627896157734-4d7d4388f28b?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1627896157734-4d7d4388f28b?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1627896157734-4d7d4388f28b?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>K2</strong>
+<small>Pakistan / China · Karakoram Range</small>
+<span class="gallery-card-description">A sharply sculpted summit surrounded by snow, ice and dark rock.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/s/photos/k2-mountain" rel="noopener noreferrer" target="_blank">Photo: Unsplash mountain collection</a></p>
+</article>
+<article class="gallery-card" data-category="himalaya">
+<a aria-label="Read the history of Annapurna I" class="gallery-history-link" href="history.html#annapurna-i">
+<img alt="Snow-covered Annapurna I rising above the Khangsar landscape in Nepal." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1697012511655-d0a318b82d3b?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1697012511655-d0a318b82d3b?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1697012511655-d0a318b82d3b?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Annapurna I</strong>
+<small>Nepal · Annapurna Himalaya</small>
+<span class="gallery-card-description">A high Himalayan summit photographed above the Khangsar region.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/a-snow-covered-mountain-with-a-sky-background-eKPALurTPKk" rel="noopener noreferrer" target="_blank">Photo: Embla Voss / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="himalaya">
+<a aria-label="Read the history of Annapurna Region" class="gallery-history-link" href="history.html#annapurna-i">
+<img alt="Snow-covered Annapurna mountain landscape near Narchyang, Nepal." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1685353259900-85286668a8f2?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1685353259900-85286668a8f2?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1685353259900-85286668a8f2?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Annapurna Region</strong>
+<small>Nepal · Narchyang Valley</small>
+<span class="gallery-card-description">A broad view of the Annapurna range, its snowfields and lower slopes.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/a-snow-covered-mountain-under-a-cloudy-blue-sky-eLfQNcL7HHo" rel="noopener noreferrer" target="_blank">Photo: mo jiaming / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="himalaya">
+<a aria-label="Read the history of Thorong La &amp; Annapurna Circuit" class="gallery-history-link" href="history.html#annapurna-region">
+<img alt="A traveller walking across a snowy Himalayan mountain landscape near Thorong La." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1684997884395-15afac8a717f?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1684997884395-15afac8a717f?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1684997884395-15afac8a717f?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Thorong La &amp; Annapurna Circuit</strong>
+<small>Nepal · High Himalayan pass</small>
+<span class="gallery-card-description">A snowy mountain trail in the wider Annapurna region.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/a-person-walking-up-the-side-of-a-snow-covered-mountain-D7B9B7vfgwM" rel="noopener noreferrer" target="_blank">Photo: Touann Gatouillat Vergos / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="himalaya">
+<a aria-label="Read the history of Machhapuchchhre" class="gallery-history-link" href="history.html#machhapuchchhre">
+<img alt="Machhapuchchhre Fishtail Mountain rising above the clouds in Nepal." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1697012511664-4e09d16ba3e7?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1697012511664-4e09d16ba3e7?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1697012511664-4e09d16ba3e7?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Machhapuchchhre</strong>
+<small>Nepal · Annapurna region</small>
+<span class="gallery-card-description">The distinctive twin summit often called the Fishtail Mountain.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/a-snow-covered-mountain-is-seen-through-the-clouds-mS2Po_GWeY4" rel="noopener noreferrer" target="_blank">Photo: Embla Voss / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="himalaya">
+<a aria-label="Read the history of Himalayan Mornings" class="gallery-history-link" href="history.html#himalayas">
+<img alt="A wide panorama of snow-covered Himalayan mountains." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1519365433452-f500ad89510a?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1519365433452-f500ad89510a?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1519365433452-f500ad89510a?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Himalayan Mornings</strong>
+<small>Himalaya · Wide snow-covered range</small>
+<span class="gallery-card-description">Layered mountain ridges and glaciers beneath a changing sky.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/landscape-photography-of-snow-covered-mountain-range-c2kpQ1xmlKw" rel="noopener noreferrer" target="_blank">Photo: Anton van der Weijst / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="himalaya">
+<a aria-label="Read the history of Kedarnath Peaks" class="gallery-history-link" href="history.html#kedarnath">
+<img alt="Snowy Himalayan mountains near the Kedarnath region of Uttarakhand, India." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1577516311194-eb14c570a137?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1577516311194-eb14c570a137?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1577516311194-eb14c570a137?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Kedarnath Peaks</strong>
+<small>India · Garhwal Himalaya</small>
+<span class="gallery-card-description">Snow-covered Himalayan scenery surrounding the historic Kedarnath region.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/mountain-covered-with-snow-ZC7w_a6vS9c" rel="noopener noreferrer" target="_blank">Photo: Krushna Patle / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="alps">
+<a aria-label="Read the history of Matterhorn" class="gallery-history-link" href="history.html#matterhorn">
+<img alt="The Matterhorn rising above surrounding snow-covered Alpine peaks." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1599913442901-fe08ee97860b?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1599913442901-fe08ee97860b?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1599913442901-fe08ee97860b?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Matterhorn</strong>
+<small>Switzerland / Italy · Pennine Alps</small>
+<span class="gallery-card-description">The famous pyramid-shaped Alpine peak above Zermatt.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/s/photos/matterhorn" rel="noopener noreferrer" target="_blank">Photo: Unsplash photo page</a></p>
+</article>
+<article class="gallery-card" data-category="alps">
+<a aria-label="Read the history of Matterhorn in Winter" class="gallery-history-link" href="history.html#matterhorn">
+<img alt="The Matterhorn above a snowy alpine forest in winter." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1575989356732-a6f467b97e97?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1575989356732-a6f467b97e97?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1575989356732-a6f467b97e97?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Matterhorn in Winter</strong>
+<small>Switzerland · Snow-covered Alpine slopes</small>
+<span class="gallery-card-description">A winter view of the sharp mountain summit and its surrounding forests.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/s/photos/matterhorn" rel="noopener noreferrer" target="_blank">Photo: Unsplash mountain collection</a></p>
+</article>
+<article class="gallery-card" data-category="alps">
+<a aria-label="Read the history of Matterhorn Reflection" class="gallery-history-link" href="history.html#matterhorn">
+<img alt="A snow-covered mountain reflected in a still alpine lake." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1674071433045-5bc9d67e7acd?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1674071433045-5bc9d67e7acd?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1674071433045-5bc9d67e7acd?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Matterhorn Reflection</strong>
+<small>Switzerland · Alpine lake view</small>
+<span class="gallery-card-description">A calm lake reflects the rugged outline of the Matterhorn.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/s/photos/matterhorn" rel="noopener noreferrer" target="_blank">Photo: Unsplash mountain collection</a></p>
+</article>
+<article class="gallery-card" data-category="alps">
+<a aria-label="Read the history of Mont Blanc Ridge" class="gallery-history-link" href="history.html#mont-blanc">
+<img alt="Snow-covered Alpine ridges and mountaineering terrain in the Mont Blanc region." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1517572856894-3c19f3bffa0e?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1517572856894-3c19f3bffa0e?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1517572856894-3c19f3bffa0e?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Mont Blanc Ridge</strong>
+<small>France / Italy · Mont Blanc Massif</small>
+<span class="gallery-card-description">A high Alpine ridgeline surrounded by snow-covered summits.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/aerial-view-of-two-people-hiking-up-snowy-mountain--X5FNFdq7Uw" rel="noopener noreferrer" target="_blank">Photo: Unsplash photo page</a></p>
+</article>
+<article class="gallery-card" data-category="alps">
+<a aria-label="Read the history of Mont Blanc Summit" class="gallery-history-link" href="history.html#mont-blanc">
+<img alt="Snow-covered peaks and glacier slopes in the Mont Blanc massif." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1572491671313-e2bb1bf15e76?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1572491671313-e2bb1bf15e76?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1572491671313-e2bb1bf15e76?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Mont Blanc Summit</strong>
+<small>France / Italy · Highest peak of the Alps</small>
+<span class="gallery-card-description">Jagged peaks and glaciers form the skyline of the Mont Blanc massif.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/s/photos/mont-blanc" rel="noopener noreferrer" target="_blank">Photo: Unsplash Mont Blanc collection</a></p>
+</article>
+<article class="gallery-card" data-category="alps">
+<a aria-label="Read the history of Mont Blanc Panorama" class="gallery-history-link" href="history.html#mont-blanc">
+<img alt="A panoramic view of snow-covered peaks above the green foothills of the Alps." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1598822396749-11d4b14d9c0f?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1598822396749-11d4b14d9c0f?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1598822396749-11d4b14d9c0f?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Mont Blanc Panorama</strong>
+<small>France · Alpine mountain landscape</small>
+<span class="gallery-card-description">A broad view from green foothills to the snowy high peaks.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/green-and-white-mountains-under-white-clouds-during-daytime-8e-azI3drbc" rel="noopener noreferrer" target="_blank">Photo: Susan Flynn / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="alps">
+<a aria-label="Read the history of Alpine Summit" class="gallery-history-link" href="history.html#alps">
+<img alt="A steep snow-capped Alpine summit under a blue sky." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1559208722-abb22e0e918e?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1559208722-abb22e0e918e?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1559208722-abb22e0e918e?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Alpine Summit</strong>
+<small>European Alps · Snow and rock</small>
+<span class="gallery-card-description">A dramatic snow-covered summit rising into a clear mountain sky.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/s/photos/peaks" rel="noopener noreferrer" target="_blank">Photo: Unsplash peaks collection</a></p>
+</article>
+<article class="gallery-card" data-category="other">
+<a aria-label="Read the history of Denali" class="gallery-history-link" href="history.html#denali">
+<img alt="Denali rising above the surrounding mountain ridges in Alaska." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1625097800255-aa20cb294ddc?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1625097800255-aa20cb294ddc?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1625097800255-aa20cb294ddc?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Denali</strong>
+<small>Alaska, United States · Alaska Range</small>
+<span class="gallery-card-description">North America’s highest mountain, known for its vast ice-covered massif.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/es/s/fotos/denali" rel="noopener noreferrer" target="_blank">Photo: Unsplash Denali collection</a></p>
+</article>
+<article class="gallery-card" data-category="other">
+<a aria-label="Read the history of Mount Fuji in Spring" class="gallery-history-link" href="history.html#mount-fuji">
+<img alt="Mount Fuji rising behind blooming cherry blossoms in Japan." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1745025911588-8b195561dc65?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1745025911588-8b195561dc65?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1745025911588-8b195561dc65?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Mount Fuji in Spring</strong>
+<small>Japan · Cherry blossom season</small>
+<span class="gallery-card-description">The symmetrical volcanic cone of Fuji framed by spring blossoms.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/mount-fuji-towers-above-blooming-cherry-blossoms-J95Hn8P_FW8" rel="noopener noreferrer" target="_blank">Photo: Gang Hao / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="other">
+<a aria-label="Read the history of Mount Fuji &amp; Lake Kawaguchi" class="gallery-history-link" href="history.html#mount-fuji">
+<img alt="Mount Fuji reflected in Lake Kawaguchi beneath cherry blossoms." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1525635569544-610f9540664a?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1525635569544-610f9540664a?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1525635569544-610f9540664a?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Mount Fuji &amp; Lake Kawaguchi</strong>
+<small>Japan · Fuji Five Lakes region</small>
+<span class="gallery-card-description">The mountain and its reflection across a calm lakeside landscape.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/cherry-blossom-distance-with-mount-fuji-japan-NdkM92CRaxg" rel="noopener noreferrer" target="_blank">Photo: Daniel Hehn / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="other">
+<a aria-label="Read the history of Mount Fuji &amp; Sakura" class="gallery-history-link" href="history.html#mount-fuji">
+<img alt="Snow-capped Mount Fuji framed by pink cherry blossoms." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Mount Fuji &amp; Sakura</strong>
+<small>Japan · Fuji Mountain</small>
+<span class="gallery-card-description">A clear view of the snow-capped peak among cherry blossom branches.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/mt-fuji-japan-9Qwbfa_RM94" rel="noopener noreferrer" target="_blank">Photo: Unsplash photo page</a></p>
+</article>
+<article class="gallery-card" data-category="other">
+<a aria-label="Read the history of Fuji at the Lakeside" class="gallery-history-link" href="history.html#mount-fuji">
+<img alt="Mount Fuji reflected in a lake with a settlement along the shoreline." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1717089634125-19f8ec12e86e?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1717089634125-19f8ec12e86e?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1717089634125-19f8ec12e86e?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Fuji at the Lakeside</strong>
+<small>Japan · Lake and mountain panorama</small>
+<span class="gallery-card-description">A quiet waterside view of Japan’s best-known mountain.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/a-mountain-with-a-lake-in-front-of-it-OZ4R7qZvzjQ" rel="noopener noreferrer" target="_blank">Photo: Unsplash Mount Fuji collection</a></p>
+</article>
+<article class="gallery-card" data-category="other">
+<a aria-label="Read the history of Fitz Roy" class="gallery-history-link" href="history.html#fitz-roy">
+<img alt="The jagged, snow-covered granite towers of the Fitz Roy range in Patagonia." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1737599127185-5656ccc50a0e?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1737599127185-5656ccc50a0e?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1737599127185-5656ccc50a0e?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Fitz Roy</strong>
+<small>Argentina / Chile · Patagonian Andes</small>
+<span class="gallery-card-description">Sharp granite towers that define the skyline of southern Patagonia.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/a-snow-covered-mountain-range-under-a-cloudy-blue-sky-4QREPUxFP3E" rel="noopener noreferrer" target="_blank">Photo: Brice Cooper / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="alps">
+<a aria-label="Read the history of Lago di Braies, Dolomites" class="gallery-history-link" href="history.html#dolomites">
+<img alt="Turquoise Lago di Braies surrounded by steep Dolomite mountain cliffs." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1692085450034-3e7b05de83ed?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1692085450034-3e7b05de83ed?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1692085450034-3e7b05de83ed?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Lago di Braies, Dolomites</strong>
+<small>Italy · Northern Italian Alps</small>
+<span class="gallery-card-description">Turquoise water beneath the distinctive limestone walls of the Dolomites.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/photos/a-lake-surrounded-by-mountains-and-trees-NwJ-bJk4VRE" rel="noopener noreferrer" target="_blank">Photo: Finge Holden / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="other">
+<a aria-label="Read the history of Mount Hood" class="gallery-history-link" href="history.html#mount-hood">
+<img alt="Mount Hood rising above an evergreen forest and a mountain lake." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1669403337335-c25e2d96317d?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1669403337335-c25e2d96317d?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1669403337335-c25e2d96317d?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Mount Hood</strong>
+<small>Oregon, United States · Cascade Range</small>
+<span class="gallery-card-description">A snow-capped volcanic peak above evergreen forest and alpine water.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/fr/photos/une-montagne-enneigee-derriere-le-mont-hood-GUhsEGUbc8M" rel="noopener noreferrer" target="_blank">Photo: Josh Hild / Unsplash</a></p>
+</article>
+<article class="gallery-card" data-category="himalaya">
+<a aria-label="Read the history of Annapurna Sunrise" class="gallery-history-link" href="history.html#annapurna-i">
+<img alt="Snow-covered Annapurna peaks beneath a clear blue Himalayan sky." decoding="async" height="650" loading="lazy" sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 30vw" src="https://images.unsplash.com/photo-1604153352266-ac3a5fc876a5?auto=format&amp;fit=crop&amp;w=900&amp;q=74" srcset="https://images.unsplash.com/photo-1604153352266-ac3a5fc876a5?auto=format&amp;fit=crop&amp;w=480&amp;q=72 480w, https://images.unsplash.com/photo-1604153352266-ac3a5fc876a5?auto=format&amp;fit=crop&amp;w=1100&amp;q=76 1100w" width="900"/>
+<span class="gallery-card-caption">
+<strong>Annapurna Sunrise</strong>
+<small>Nepal · Annapurna Himalaya</small>
+<span class="gallery-card-description">Morning light reveals the glacier-cut slopes and snowy Himalayan ridges.</span>
+<span class="gallery-card-action">Read mountain history <span aria-hidden="true">→</span></span>
+</span>
+</a>
+<p class="gallery-photo-credit"><a href="https://unsplash.com/s/photos/annapurna" rel="noopener noreferrer" target="_blank">Photo: Unsplash photo page</a></p>
+</article>
+</div>
+<p aria-live="polite" class="gallery-status" id="galleryStatus">Showing all 25 photographs.</p>
+</section>
+<section class="gallery-video-section">
+<div class="gallery-video-copy">
+<span class="gallery-kicker">WATCH &amp; LEARN</span>
+<h2>A virtual journey through mountain regions</h2>
+<p>Explore mountain habitats and learn why conservation matters. This educational video resource is provided by the United Nations Environment Programme.</p>
+<a class="gallery-video-link" href="https://www.unep.org/news-and-stories/video/take-virtual-journey-mountains" rel="noopener noreferrer" target="_blank">Visit the UNEP video page <i data-lucide="external-link"></i></a>
+<p class="gallery-video-note">The video and the externally hosted photographs require an internet connection. Gallery images are resized for display and load as you scroll.</p>
+</div>
+<div class="gallery-video-frame">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/_uTcKrXoD_Y" title="UNEP virtual journey through mountain regions"></iframe>
+</div>
+</section>
+<section class="gallery-note">
+<i data-lucide="leaf"></i>
+<p>Photographs are credited to their Unsplash photo pages. Images are requested in responsive sizes and loaded as they enter the viewport to help reduce unnecessary page downloads.</p>
+</section>
+</main>
+<footer class="footer">
+<p>© 2026 Alpine Ascents. All rights reserved.</p>
+</footer>
+<div class="location-ticker" id="locationTicker"><div class="ticker-track"><span class="ticker-message" id="locationTickerText">Date and time: loading | Location: Alpine Ascents</span><span class="ticker-message" aria-hidden="true">Date and time: loading | Location: Alpine Ascents</span></div></div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "organizations": [
+    {
+      "name": "International Climbing and Mountaineering Federation (UIAA)",
+      "location": "Bern, Switzerland",
+      "role": "International federation supporting mountaineering and climbing worldwide.",
+      "website": "https://www.theuiaa.org/",
+      "map": "https://www.google.com/maps/search/?api=1&query=UIAA+Monbijoustrasse+61+Bern+Switzerland"
+    },
+    {
+      "name": "American Alpine Club",
+      "location": "Golden, Colorado, USA",
+      "role": "A U.S. climbing and mountaineering community organization.",
+      "website": "https://americanalpineclub.org/",
+      "map": "https://www.google.com/maps/search/?api=1&query=American+Alpine+Club+710+10th+Street+Golden+Colorado"
+    },
+    {
+      "name": "British Mountaineering Council",
+      "location": "Manchester, United Kingdom",
+      "role": "A national organization representing climbing and mountaineering in the UK.",
+      "website": "https://www.thebmc.co.uk/",
+      "map": "https://www.google.com/maps/search/?api=1&query=British+Mountaineering+Council+The+Old+Church+Manchester"
+    }
+  ]
+}

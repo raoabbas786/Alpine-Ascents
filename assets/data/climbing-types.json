@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Alpine mountaineering",
+    "description": "A broad mountain discipline involving varied terrain and changing environmental conditions."
+  },
+  {
+    "name": "Mountain trekking",
+    "description": "Long-distance walking through mountain landscapes, valleys and established trails."
+  },
+  {
+    "name": "Rock climbing",
+    "description": "A specialist discipline focused on movement on natural rock, with instruction and safety systems."
+  },
+  {
+    "name": "Ice and snow climbing",
+    "description": "Specialist study of frozen mountain environments and their changing conditions."
+  },
+  {
+    "name": "Expedition mountaineering",
+    "description": "Organized journeys involving planning, teamwork, local knowledge and extended time in remote regions."
+  }
+]

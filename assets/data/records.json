@@ -1,0 +1,176 @@
+{
+    "mountains": [
+        {
+            "rank": 1,
+            "name": "Mount Everest",
+            "height": "8,848.86 m",
+            "range": "Himalayas",
+            "location": "Nepal / China",
+            "note": "The highest point on Earth above mean sea level.",
+            "sourceName": "Nepal–China joint height announcement (2020)",
+            "sourceUrl": "https://doi.org/10.1016/j.geog.2021.04.002"
+        },
+        {
+            "rank": 2,
+            "name": "K2",
+            "height": "8,611 m",
+            "range": "Karakoram",
+            "location": "Pakistan / China",
+            "note": "The world's second-highest mountain above sea level.",
+            "sourceName": "Guinness World Records — Tallest mountain list",
+            "sourceUrl": "https://www.guinnessworldrecords.com/world-records/tallest-mountain"
+        },
+        {
+            "rank": 3,
+            "name": "Kangchenjunga",
+            "height": "8,586 m",
+            "range": "Himalayas",
+            "location": "Nepal / India",
+            "note": "The third-highest mountain above sea level.",
+            "sourceName": "Guinness World Records — Tallest mountain list",
+            "sourceUrl": "https://www.guinnessworldrecords.com/world-records/tallest-mountain"
+        },
+        {
+            "rank": 4,
+            "name": "Lhotse",
+            "height": "8,516 m",
+            "range": "Himalayas",
+            "location": "Nepal / China",
+            "note": "The fourth-highest mountain above sea level.",
+            "sourceName": "Guinness World Records — Tallest mountain list",
+            "sourceUrl": "https://www.guinnessworldrecords.com/world-records/tallest-mountain"
+        },
+        {
+            "rank": 5,
+            "name": "Makalu",
+            "height": "8,485 m",
+            "range": "Himalayas",
+            "location": "Nepal / China",
+            "note": "The fifth-highest mountain above sea level.",
+            "sourceName": "Guinness World Records — Tallest mountain list",
+            "sourceUrl": "https://www.guinnessworldrecords.com/world-records/tallest-mountain"
+        },
+        {
+            "rank": 6,
+            "name": "Cho Oyu",
+            "height": "8,188 m",
+            "range": "Himalayas",
+            "location": "Nepal / China",
+            "note": "The sixth-highest mountain above sea level.",
+            "sourceName": "Guinness World Records — Tallest mountain list",
+            "sourceUrl": "https://www.guinnessworldrecords.com/world-records/tallest-mountain"
+        },
+        {
+            "rank": 7,
+            "name": "Dhaulagiri I",
+            "height": "8,167 m",
+            "range": "Himalayas",
+            "location": "Nepal",
+            "note": "The seventh-highest mountain above sea level.",
+            "sourceName": "Guinness World Records — Tallest mountain list",
+            "sourceUrl": "https://www.guinnessworldrecords.com/world-records/tallest-mountain"
+        },
+        {
+            "rank": 8,
+            "name": "Manaslu",
+            "height": "8,163 m",
+            "range": "Himalayas",
+            "location": "Nepal",
+            "note": "The eighth-highest mountain above sea level.",
+            "sourceName": "Guinness World Records — Tallest mountain list",
+            "sourceUrl": "https://www.guinnessworldrecords.com/world-records/tallest-mountain"
+        },
+        {
+            "rank": 9,
+            "name": "Nanga Parbat",
+            "height": "8,126 m",
+            "range": "Himalayas",
+            "location": "Pakistan",
+            "note": "The ninth-highest mountain above sea level.",
+            "sourceName": "Guinness World Records — Tallest mountain list",
+            "sourceUrl": "https://www.guinnessworldrecords.com/world-records/tallest-mountain"
+        },
+        {
+            "rank": 10,
+            "name": "Annapurna I",
+            "height": "8,091 m",
+            "range": "Himalayas",
+            "location": "Nepal",
+            "note": "The tenth-highest mountain above sea level.",
+            "sourceName": "Guinness World Records — Tallest mountain list",
+            "sourceUrl": "https://www.guinnessworldrecords.com/world-records/tallest-mountain"
+        }
+    ],
+    "milestones": [
+        {
+            "year": "1786",
+            "date": "8 August 1786",
+            "title": "First recorded ascent of Mont Blanc",
+            "people": "Michel-Gabriel Paccard and Jacques Balmat",
+            "description": "Paccard and Balmat reached the summit of Mont Blanc. This event is widely recognised as a landmark in the history of modern Alpine mountaineering.",
+            "sourceName": "Chamonix Mont-Blanc — First ascent story",
+            "sourceUrl": "https://en.chamonix.com/our-inspirations/the-incredible-story-of-jacques-balmat-s-alpine-stick",
+            "location": "France"
+        },
+        {
+            "year": "1950",
+            "date": "3 June 1950",
+            "title": "First 8,000-metre peak climbed",
+            "people": "Maurice Herzog and Louis Lachenal",
+            "description": "The pair made the first ascent of Annapurna I, the first 8,000-metre mountain to be climbed.",
+            "sourceName": "American Alpine Club — Maurice Herzog, 1919–2012",
+            "sourceUrl": "https://publications.americanalpineclub.org/articles/13201212374.pdf",
+            "location": "Nepal"
+        },
+        {
+            "year": "1953",
+            "date": "29 May 1953",
+            "title": "First ascent of Mount Everest",
+            "people": "Edmund Hillary and Tenzing Norgay",
+            "description": "Hillary and Tenzing became the first people confirmed to reach the summit of Mount Everest.",
+            "sourceName": "NZ History — Hillary and Tenzing reach summit of Everest",
+            "sourceUrl": "https://nzhistory.govt.nz/edmund-hillary-and-tensing-norgay-reach-summit-of-everest",
+            "location": "Nepal / China"
+        },
+        {
+            "year": "1954",
+            "date": "31 July 1954",
+            "title": "First ascent of K2",
+            "people": "Achille Compagnoni and Lino Lacedelli",
+            "description": "Compagnoni and Lacedelli reached the summit of K2 during the Italian expedition led by Ardito Desio.",
+            "sourceName": "American Alpine Club — Ascent of K2",
+            "sourceUrl": "https://publications.americanalpineclub.org/articles/12195617200",
+            "location": "Pakistan / China"
+        },
+        {
+            "year": "1980",
+            "date": "17 February 1980",
+            "title": "First winter ascent of Mount Everest",
+            "people": "Krzysztof Wielicki and Leszek Cichy",
+            "description": "The Polish climbers made the first winter-season ascent of Mount Everest, a notable historical milestone.",
+            "sourceName": "Guinness World Records — First winter climb of Everest",
+            "sourceUrl": "https://www.guinnessworldrecords.com/world-records/550487-first-winter-climb-of-everest",
+            "location": "Nepal / China"
+        },
+        {
+            "year": "1986",
+            "date": "16 October 1986",
+            "title": "First person to climb all 14 eight-thousanders",
+            "people": "Reinhold Messner",
+            "description": "Messner became the first person recorded by Guinness World Records to have climbed all 14 of the world's main 8,000-metre peaks.",
+            "sourceName": "Guinness World Records — First person to climb all 8,000-m peaks",
+            "sourceUrl": "https://www.guinnessworldrecords.com/world-records/first-person-to-climb-all-8000-m-peaks",
+            "location": "Himalayas — 14 eight-thousanders"
+        },
+        {
+            "year": "2013",
+            "date": "19 May 2013",
+            "title": "First Pakistani woman to summit Everest",
+            "people": "Samina Baig",
+            "description": "Samina Baig became the first Pakistani woman to reach the summit of Mount Everest, a notable milestone in Pakistan's mountaineering history.",
+            "sourceName": "BBC News — Pakistani woman reaches Everest summit",
+            "sourceUrl": "https://www.bbc.com/news/world-asia-22588763",
+            "location": "Nepal / China"
+        }
+    ]
+}
